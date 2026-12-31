@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <PlatformTarget>x64</PlatformTarget>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AssemblyName>TouchLink</AssemblyName>
+    <RootNamespace>TouchLink</RootNamespace>
+    <Version>1.1.0</Version>
+    <Product>TouchLink</Product>
+    <Description>TouchLink PC control panel</Description>
+    <ApplicationIcon>touchlink.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <DebugType>none</DebugType>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+  <!-- On Windows the reference assemblies come from NuGet automatically.
+       On Linux: -p:FrameworkPathOverride=/usr/lib/mono/4.8-api -p:AutomaticallyUseReferenceAssemblyPackages=false -->
+</Project>
