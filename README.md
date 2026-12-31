@@ -5,7 +5,7 @@
 Turns an iPhone into a wireless control panel for a Windows 11 PC. Everything runs on your own network; nothing goes through the internet.
 
 ## Set up
-1. Run `TouchLink-Setup.exe`. It isn't code-signed, so Windows SmartScreen may ask: choose **More info › Run anyway**.
+1. Download and run [`TouchLink-Setup.exe`](download/TouchLink-Setup.exe) (version 1.1.0). It isn't code-signed, so Windows SmartScreen may ask: choose **More info › Run anyway**.
 2. TouchLink opens on its Pair page. Scan the code with the iPhone Camera and follow the steps in Safari (install the profile, switch on trust).
 3. Add TouchLink to the Home Screen, open it from there, tap **Scan the code**, and point it at the PC again.
 
